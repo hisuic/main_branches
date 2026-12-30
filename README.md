@@ -1,4 +1,6 @@
-# many_main_branches
+# About this repository
+
+This repository has 10 main branches XD
 
 FizzBuzz from 1 to 15 in 10 languages, one per branch.
 
